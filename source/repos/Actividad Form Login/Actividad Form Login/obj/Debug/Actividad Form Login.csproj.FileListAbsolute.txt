@@ -1,0 +1,11 @@
+C:\Users\domin\source\repos\Actividad Form Login\Actividad Form Login\bin\Debug\Actividad Form Login.exe.config
+C:\Users\domin\source\repos\Actividad Form Login\Actividad Form Login\bin\Debug\Actividad Form Login.exe
+C:\Users\domin\source\repos\Actividad Form Login\Actividad Form Login\bin\Debug\Actividad Form Login.pdb
+C:\Users\domin\source\repos\Actividad Form Login\Actividad Form Login\obj\Debug\Actividad Form Login.csproj.AssemblyReference.cache
+C:\Users\domin\source\repos\Actividad Form Login\Actividad Form Login\obj\Debug\Actividad_Form_Login.Form1.resources
+C:\Users\domin\source\repos\Actividad Form Login\Actividad Form Login\obj\Debug\Actividad_Form_Login.Properties.Resources.resources
+C:\Users\domin\source\repos\Actividad Form Login\Actividad Form Login\obj\Debug\Actividad Form Login.csproj.GenerateResource.cache
+C:\Users\domin\source\repos\Actividad Form Login\Actividad Form Login\obj\Debug\Actividad Form Login.csproj.CoreCompileInputs.cache
+C:\Users\domin\source\repos\Actividad Form Login\Actividad Form Login\obj\Debug\Actividad Form Login.exe
+C:\Users\domin\source\repos\Actividad Form Login\Actividad Form Login\obj\Debug\Actividad Form Login.pdb
+C:\Users\domin\source\repos\Actividad Form Login\Actividad Form Login\obj\Debug\Actividad_Form_Login.FrmBienvenido.resources
