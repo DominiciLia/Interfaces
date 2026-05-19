@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/Acesso a Datos/">
+    <Project Path="Acesso a Datos/Acesso a Datos.csproj" />
+  </Folder>
+  <Folder Name="/Entidades/">
+    <Project Path="Entidades/Entidades.csproj" />
+  </Folder>
+  <Folder Name="/Logica de negocios/" />
+  <Folder Name="/Presentacion/">
+    <Project Path="PracticaInterfacess/PracticaInterfacess.csproj" />
+  </Folder>
+</Solution>

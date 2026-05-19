@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\domin\\source\\repos\\Practica Interfaces\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4828F886-6BBA-44DE-BD1A-A427BDA304A8}|PracticaInterfacess\\PracticaInterfacess.csproj|c:\\users\\domin\\source\\repos\\practica interfaces\\practicainterfacess\\frmcrud.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{4828F886-6BBA-44DE-BD1A-A427BDA304A8}|PracticaInterfacess\\PracticaInterfacess.csproj|solutionrelative:practicainterfacess\\frmcrud.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{587CCDA9-0C77-4672-83AE-5EF1DBDADFA6}|Acesso a Datos\\Acesso a Datos.csproj|c:\\users\\domin\\source\\repos\\practica interfaces\\acesso a datos\\accesoproductos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{587CCDA9-0C77-4672-83AE-5EF1DBDADFA6}|Acesso a Datos\\Acesso a Datos.csproj|solutionrelative:acesso a datos\\accesoproductos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{587CCDA9-0C77-4672-83AE-5EF1DBDADFA6}|Acesso a Datos\\Acesso a Datos.csproj|c:\\users\\domin\\source\\repos\\practica interfaces\\acesso a datos\\acessoclientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{587CCDA9-0C77-4672-83AE-5EF1DBDADFA6}|Acesso a Datos\\Acesso a Datos.csproj|solutionrelative:acesso a datos\\acessoclientes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{587CCDA9-0C77-4672-83AE-5EF1DBDADFA6}|Acesso a Datos\\Acesso a Datos.csproj|c:\\users\\domin\\source\\repos\\practica interfaces\\acesso a datos\\conexionbdd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{587CCDA9-0C77-4672-83AE-5EF1DBDADFA6}|Acesso a Datos\\Acesso a Datos.csproj|solutionrelative:acesso a datos\\conexionbdd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A021896-67C1-42B5-A22E-B41FE6A83216}|Entidades\\Entidades.csproj|c:\\users\\domin\\source\\repos\\practica interfaces\\entidades\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A021896-67C1-42B5-A22E-B41FE6A83216}|Entidades\\Entidades.csproj|solutionrelative:entidades\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Cliente.cs",
+              "DocumentMoniker": "C:\\Users\\domin\\source\\repos\\Practica Interfaces\\Entidades\\Cliente.cs",
+              "RelativeDocumentMoniker": "Entidades\\Cliente.cs",
+              "ToolTip": "C:\\Users\\domin\\source\\repos\\Practica Interfaces\\Entidades\\Cliente.cs",
+              "RelativeToolTip": "Entidades\\Cliente.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAcwBAAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T20:49:18.836Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AcessoClientes.cs",
+              "DocumentMoniker": "C:\\Users\\domin\\source\\repos\\Practica Interfaces\\Acesso a Datos\\AcessoClientes.cs",
+              "RelativeDocumentMoniker": "Acesso a Datos\\AcessoClientes.cs",
+              "ToolTip": "C:\\Users\\domin\\source\\repos\\Practica Interfaces\\Acesso a Datos\\AcessoClientes.cs",
+              "RelativeToolTip": "Acesso a Datos\\AcessoClientes.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T21:33:48.1Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmCRUD.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\domin\\source\\repos\\Practica Interfaces\\PracticaInterfacess\\frmCRUD.cs",
+              "RelativeDocumentMoniker": "PracticaInterfacess\\frmCRUD.cs",
+              "ToolTip": "C:\\Users\\domin\\source\\repos\\Practica Interfaces\\PracticaInterfacess\\frmCRUD.cs [Design]",
+              "RelativeToolTip": "PracticaInterfacess\\frmCRUD.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T23:26:23.119Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ConexionBDD.cs",
+              "DocumentMoniker": "C:\\Users\\domin\\source\\repos\\Practica Interfaces\\Acesso a Datos\\ConexionBDD.cs",
+              "RelativeDocumentMoniker": "Acesso a Datos\\ConexionBDD.cs",
+              "ToolTip": "C:\\Users\\domin\\source\\repos\\Practica Interfaces\\Acesso a Datos\\ConexionBDD.cs",
+              "RelativeToolTip": "Acesso a Datos\\ConexionBDD.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T22:00:02.849Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AccesoProductos.cs",
+              "DocumentMoniker": "C:\\Users\\domin\\source\\repos\\Practica Interfaces\\Acesso a Datos\\AccesoProductos.cs",
+              "RelativeDocumentMoniker": "Acesso a Datos\\AccesoProductos.cs",
+              "ToolTip": "C:\\Users\\domin\\source\\repos\\Practica Interfaces\\Acesso a Datos\\AccesoProductos.cs",
+              "RelativeToolTip": "Acesso a Datos\\AccesoProductos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T21:42:00.624Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,9 +1,0 @@
-C:\Users\domin\source\repos\Intento 3 ConexionBD\LogicaNegocio\bin\Debug\LogicaNegocio.dll
-C:\Users\domin\source\repos\Intento 3 ConexionBD\LogicaNegocio\bin\Debug\LogicaNegocio.pdb
-C:\Users\domin\source\repos\Intento 3 ConexionBD\LogicaNegocio\bin\Debug\AccesoDatos.dll
-C:\Users\domin\source\repos\Intento 3 ConexionBD\LogicaNegocio\bin\Debug\AccesoDatos.pdb
-C:\Users\domin\source\repos\Intento 3 ConexionBD\LogicaNegocio\obj\Debug\LogicaNegocio.csproj.AssemblyReference.cache
-C:\Users\domin\source\repos\Intento 3 ConexionBD\LogicaNegocio\obj\Debug\LogicaNegocio.csproj.CoreCompileInputs.cache
-C:\Users\domin\source\repos\Intento 3 ConexionBD\LogicaNegocio\obj\Debug\LogicaNe.53575492.Up2Date
-C:\Users\domin\source\repos\Intento 3 ConexionBD\LogicaNegocio\obj\Debug\LogicaNegocio.dll
-C:\Users\domin\source\repos\Intento 3 ConexionBD\LogicaNegocio\obj\Debug\LogicaNegocio.pdb
