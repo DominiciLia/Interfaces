@@ -1,12 +1,14 @@
 <Solution>
   <Folder Name="/Acesso a Datos/">
-    <Project Path="Acesso a Datos/Acesso a Datos.csproj" />
+    <Project Path="Acesso a Datos/Acesso a Datos.csproj" Id="587ccda9-0c77-4672-83ae-5ef1dbdadfa6" />
   </Folder>
   <Folder Name="/Entidades/">
-    <Project Path="Entidades/Entidades.csproj" />
+    <Project Path="Entidades/Entidades.csproj" Id="0a021896-67c1-42b5-a22e-b41fe6a83216" />
   </Folder>
-  <Folder Name="/Logica de negocios/" />
+  <Folder Name="/Logica de negocios/">
+    <Project Path="LogicaDeNegocio/LogicaDeNegocio.csproj" Id="8f8da69e-3ca0-42b1-b373-678c39827467" />
+  </Folder>
   <Folder Name="/Presentacion/">
-    <Project Path="PracticaInterfacess/PracticaInterfacess.csproj" />
+    <Project Path="frmCRUD/frmCRUD.csproj" Id="25e98db2-a5da-467b-919f-18d584969545" />
   </Folder>
 </Solution>

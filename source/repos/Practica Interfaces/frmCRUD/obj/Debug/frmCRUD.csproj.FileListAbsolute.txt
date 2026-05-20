@@ -1,0 +1,29 @@
+C:\Users\domin\source\repos\Practica Interfaces\frmCRUD\bin\Debug\frmCRUD.exe.config
+C:\Users\domin\source\repos\Practica Interfaces\frmCRUD\bin\Debug\frmCRUD.exe
+C:\Users\domin\source\repos\Practica Interfaces\frmCRUD\bin\Debug\frmCRUD.pdb
+C:\Users\domin\source\repos\Practica Interfaces\frmCRUD\obj\Debug\frmCRUD.csproj.AssemblyReference.cache
+C:\Users\domin\source\repos\Practica Interfaces\frmCRUD\obj\Debug\frmCRUD.Form1.resources
+C:\Users\domin\source\repos\Practica Interfaces\frmCRUD\obj\Debug\frmCRUD.Properties.Resources.resources
+C:\Users\domin\source\repos\Practica Interfaces\frmCRUD\obj\Debug\frmCRUD.csproj.GenerateResource.cache
+C:\Users\domin\source\repos\Practica Interfaces\frmCRUD\obj\Debug\frmCRUD.csproj.CoreCompileInputs.cache
+C:\Users\domin\source\repos\Practica Interfaces\frmCRUD\obj\Debug\frmCRUD.exe
+C:\Users\domin\source\repos\Practica Interfaces\frmCRUD\obj\Debug\frmCRUD.pdb
+C:\Users\domin\source\repos\Practica Interfaces\frmCRUD\bin\Debug\Entidades.dll
+C:\Users\domin\source\repos\Practica Interfaces\frmCRUD\bin\Debug\LogicaDeNegocio.dll
+C:\Users\domin\source\repos\Practica Interfaces\frmCRUD\bin\Debug\Acesso a Datos.dll
+C:\Users\domin\source\repos\Practica Interfaces\frmCRUD\bin\Debug\Dapper.dll
+C:\Users\domin\source\repos\Practica Interfaces\frmCRUD\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\domin\source\repos\Practica Interfaces\frmCRUD\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\domin\source\repos\Practica Interfaces\frmCRUD\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\domin\source\repos\Practica Interfaces\frmCRUD\bin\Debug\Entidades.pdb
+C:\Users\domin\source\repos\Practica Interfaces\frmCRUD\bin\Debug\Entidades.dll.config
+C:\Users\domin\source\repos\Practica Interfaces\frmCRUD\bin\Debug\LogicaDeNegocio.pdb
+C:\Users\domin\source\repos\Practica Interfaces\frmCRUD\bin\Debug\Acesso a Datos.pdb
+C:\Users\domin\source\repos\Practica Interfaces\frmCRUD\bin\Debug\Acesso a Datos.dll.config
+C:\Users\domin\source\repos\Practica Interfaces\frmCRUD\bin\Debug\Dapper.xml
+C:\Users\domin\source\repos\Practica Interfaces\frmCRUD\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\domin\source\repos\Practica Interfaces\frmCRUD\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\domin\source\repos\Practica Interfaces\frmCRUD\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\domin\source\repos\Practica Interfaces\frmCRUD\obj\Debug\frmCRUD.csproj.SuggestedBindingRedirects.cache
+C:\Users\domin\source\repos\Practica Interfaces\frmCRUD\obj\Debug\frmCRUD.exe.config
+C:\Users\domin\source\repos\Practica Interfaces\frmCRUD\obj\Debug\frmCRUD.csproj.Up2Date

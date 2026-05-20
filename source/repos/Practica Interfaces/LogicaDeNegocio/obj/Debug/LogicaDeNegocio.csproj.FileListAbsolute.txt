@@ -1,0 +1,21 @@
+C:\Users\domin\source\repos\Practica Interfaces\LogicaDeNegocio\bin\Debug\LogicaDeNegocio.dll
+C:\Users\domin\source\repos\Practica Interfaces\LogicaDeNegocio\bin\Debug\LogicaDeNegocio.pdb
+C:\Users\domin\source\repos\Practica Interfaces\LogicaDeNegocio\bin\Debug\Acesso a Datos.dll
+C:\Users\domin\source\repos\Practica Interfaces\LogicaDeNegocio\bin\Debug\Entidades.dll
+C:\Users\domin\source\repos\Practica Interfaces\LogicaDeNegocio\bin\Debug\Dapper.dll
+C:\Users\domin\source\repos\Practica Interfaces\LogicaDeNegocio\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\domin\source\repos\Practica Interfaces\LogicaDeNegocio\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\domin\source\repos\Practica Interfaces\LogicaDeNegocio\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\domin\source\repos\Practica Interfaces\LogicaDeNegocio\bin\Debug\Acesso a Datos.pdb
+C:\Users\domin\source\repos\Practica Interfaces\LogicaDeNegocio\bin\Debug\Acesso a Datos.dll.config
+C:\Users\domin\source\repos\Practica Interfaces\LogicaDeNegocio\bin\Debug\Entidades.pdb
+C:\Users\domin\source\repos\Practica Interfaces\LogicaDeNegocio\bin\Debug\Entidades.dll.config
+C:\Users\domin\source\repos\Practica Interfaces\LogicaDeNegocio\bin\Debug\Dapper.xml
+C:\Users\domin\source\repos\Practica Interfaces\LogicaDeNegocio\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\domin\source\repos\Practica Interfaces\LogicaDeNegocio\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\domin\source\repos\Practica Interfaces\LogicaDeNegocio\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\domin\source\repos\Practica Interfaces\LogicaDeNegocio\obj\Debug\LogicaDeNegocio.csproj.AssemblyReference.cache
+C:\Users\domin\source\repos\Practica Interfaces\LogicaDeNegocio\obj\Debug\LogicaDeNegocio.csproj.CoreCompileInputs.cache
+C:\Users\domin\source\repos\Practica Interfaces\LogicaDeNegocio\obj\Debug\LogicaDe.3EC85E2B.Up2Date
+C:\Users\domin\source\repos\Practica Interfaces\LogicaDeNegocio\obj\Debug\LogicaDeNegocio.dll
+C:\Users\domin\source\repos\Practica Interfaces\LogicaDeNegocio\obj\Debug\LogicaDeNegocio.pdb

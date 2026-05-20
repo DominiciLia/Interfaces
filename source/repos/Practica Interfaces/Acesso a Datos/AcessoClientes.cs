@@ -13,14 +13,19 @@ namespace Acesso_a_Datos
     {
         ConexionBDD conexionBDD = new ConexionBDD();
 
-
         public void Delete(int id)
         {
             using (var connection = conexionBDD.ObtenerConexion())
             {
-                string sql = "DELETE FROM Cliente WHERE Id = @Id";
+                string eliminarProductos =
+                    "DELETE FROM Producto WHERE ClienteID = @Id";
 
-                connection.Execute(sql, new { Id = id });
+                connection.Execute(eliminarProductos, new { Id = id });
+
+                string eliminarCliente =
+                    "DELETE FROM Cliente WHERE ClienteID = @Id";
+
+                connection.Execute(eliminarCliente, new { Id = id });
             }
         }
 
@@ -51,9 +56,9 @@ namespace Acesso_a_Datos
 
             using (var connection = conexionBDD.ObtenerConexion())
             {
-                string query = "SELECT * FROM Cliente WHERE Id = @Id";
+                string query = "SELECT * FROM Cliente WHERE @ClienteID = @ClienteID";
 
-                return connection.QueryFirstOrDefault<Cliente>(query,new { Id = id }
+                return connection.QueryFirstOrDefault<Cliente>(query, new { Id = id });
             }
 
 
@@ -68,7 +73,7 @@ namespace Acesso_a_Datos
                  SET Nombre = @Nombre,
                  Apellido = @Apellido,
                  Ciudad = @Ciudad
-                 WHERE Id = @Id";
+                 WHERE ClienteID = @ClienteID";
 
                 connection.Execute(query, cliente);
 

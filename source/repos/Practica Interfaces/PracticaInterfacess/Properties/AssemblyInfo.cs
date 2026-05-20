@@ -5,11 +5,11 @@ using System.Runtime.InteropServices;
 // General Information about an assembly is controlled through the following
 // set of attributes. Change these attribute values to modify the information
 // associated with an assembly.
-[assembly: AssemblyTitle("PracticaInterfacess")]
+[assembly: AssemblyTitle("Practicainterfacess")]
 [assembly: AssemblyDescription("")]
 [assembly: AssemblyConfiguration("")]
 [assembly: AssemblyCompany("")]
-[assembly: AssemblyProduct("PracticaInterfacess")]
+[assembly: AssemblyProduct("Practicainterfacess")]
 [assembly: AssemblyCopyright("Copyright ©  2026")]
 [assembly: AssemblyTrademark("")]
 [assembly: AssemblyCulture("")]
@@ -20,7 +20,7 @@ using System.Runtime.InteropServices;
 [assembly: ComVisible(false)]
 
 // The following GUID is for the ID of the typelib if this project is exposed to COM
-[assembly: Guid("4828f886-6bba-44de-bd1a-a427bda304a8")]
+[assembly: Guid("f5592777-d431-4ba6-9251-d66a0fa7aed5")]
 
 // Version information for an assembly consists of the following four values:
 //

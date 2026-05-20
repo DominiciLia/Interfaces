@@ -8,7 +8,7 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 
-namespace PracticaInterfacess
+namespace Practicainterfacess
 {
     public partial class frmCRUD : Form
     {

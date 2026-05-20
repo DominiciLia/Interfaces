@@ -17,7 +17,7 @@ namespace Acesso_a_Datos
         {
             using (var connection = conexionBDD.ObtenerConexion())
             {
-                string sql = "DELETE FROM Producto WHERE Id = @Id";
+                string sql = "DELETE FROM Producto WHERE ProductoID = @Id";
 
                 connection.Execute(sql, new { Id = id });
             }
@@ -39,7 +39,7 @@ namespace Acesso_a_Datos
         {
             using (var connection = conexionBDD.ObtenerConexion())
             {
-                var sql = "INSERT INTO Producto  (Nombre, Apellido, Ciudad) VALUES (@Nombre, @Apellido, @Ciudad)";
+                var sql = "INSERT INTO Producto  (NombreProducto, ClienteID, Cantidad, Precio) VALUES (@NombreProducto, @ClienteID, @Cantidad, @Precio)";
                 var filasAfectadas = connection.Execute(sql, producto);
             }
         }
@@ -50,7 +50,7 @@ namespace Acesso_a_Datos
 
             using (var connection = conexionBDD.ObtenerConexion())
             {
-                string query = "SELECT * FROM Producto WHERE Id = @Id";
+                string query = "SELECT * FROM Producto WHERE ProductoID = @Id";
 
                 return connection.QueryFirstOrDefault<Producto>(query, new { Id = id });
             }
@@ -67,7 +67,7 @@ namespace Acesso_a_Datos
                  ClienteID = @ClienteID,
                  Cantidad = @Cantidad,
                  Precio= @Precio
-                 WHERE Id = @Id";
+                 WHERE ProductoID = @ProductoID";
 
                 connection.Execute(query,producto);
 
